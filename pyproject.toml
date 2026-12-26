@@ -22,5 +22,5 @@ tor_runner = "tor_runner.__main__:main"
 Repository = "https://github.com/tn3w/TorRunner"
 
 [build-system]
-requires = ["setuptools>=77"]
+requires = ["setuptools>=84.2.1"]
 build-backend = "setuptools.build_meta"
